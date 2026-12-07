@@ -8,10 +8,9 @@ from datetime import date, datetime
 import time
 import schedule
 
-hoje = date.today()
-
 def enviar_email():
-  
+  hoje = date.today()
+
   for nascimentos in aniversariantes.dados:
     nascimento = datetime.strptime(nascimentos["data_niver"], "%d/%m/%Y").date()
     print(f"📅 Data de nascimento - {nascimento.day:02}/{nascimento.month:02}")
