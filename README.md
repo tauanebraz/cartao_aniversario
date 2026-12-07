@@ -20,7 +20,13 @@ O projeto foi desenvolvido com o objetivo de praticar automação em Python, man
 
 O e-mail é composto por uma mensagem personalizada em HTML, acompanhada de elementos visuais para tornar a experiência mais especial.
 
-
+<p align="center">
+  <img
+    src="imagens/email-aniversario-privacidade.png"
+    alt="Exemplo do cartão de aniversário enviado por e-mail"
+    width="400"
+  />
+</p>
 
 ## 🛠️ Tecnologias e ferramentas
 
